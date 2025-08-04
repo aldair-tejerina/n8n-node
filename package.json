@@ -1,0 +1,12 @@
+{
+  "name": "n8n-node",
+  "version": "1.0.0",
+  "description": "Instalación de n8n sin Docker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "n8n": "^1.45.0"
+  }
+}
